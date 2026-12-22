@@ -1,0 +1,51 @@
+{
+  "name": "unwritten",
+  "version": "1.0.0",
+  "description": "Evidence-backed maintenance knowledge reviews for Jira and Confluence",
+  "private": true,
+  "engines": {
+    "node": ">=26.12.1 <27"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "build:offline": "node scripts/build-offline.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "test:ui": "npm run build:offline && playwright test",
+    "forge:setup": "node scripts/forge-setup.mjs",
+    "lint:forge": "forge lint",
+    "verify": "npm run typecheck && npm test && npm run build",
+    "check:forge": "node scripts/check-forge.mjs"
+  },
+  "dependencies": {
+    "@atlaskit/tokens": "^20.17.0",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@forge/api": "^8.6.1",
+    "@forge/bridge": "^7.5.1",
+    "@forge/kvs": "^2.1.5",
+    "@forge/resolver": "^2.0.2",
+    "htmlparser2": "^12.0.0",
+    "lucide-react": "^1.94.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@forge/cli": "^16.2.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "18",
+    "@types/react-dom": "18",
+    "@vitejs/plugin-react": "^6.3.1",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "5.9",
+    "vite": "^8.4.5",
+    "yaml": "^2.9.1"
+  },
+  "overrides": {
+    "prosemirror-view": "1.42.3"
+  }
+}

@@ -1,0 +1,170 @@
+1
+00:00:00,000 --> 00:00:03,658
+Imagine your most experienced engineer retires tomorrow.
+
+2
+00:00:03,658 --> 00:00:06,550
+What knowledge disappears with them?
+
+3
+00:00:06,550 --> 00:00:10,009
+At Aozora, a fictional parts plant in Kobe,
+
+4
+00:00:10,009 --> 00:00:13,050
+a machining problem keeps coming back.
+
+5
+00:00:13,050 --> 00:00:16,777
+Look at CNC-04. Five tickets were closed.
+
+6
+00:00:16,777 --> 00:00:20,850
+The sixth was reopened for the same dimensional drift.
+
+7
+00:00:20,850 --> 00:00:23,525
+Here’s a clue in Kenji’s Jira comment.
+
+8
+00:00:23,525 --> 00:00:27,450
+He compared the first piece against a reference sample.
+
+9
+00:00:27,450 --> 00:00:30,425
+Now read the official Confluence procedure.
+
+10
+00:00:30,425 --> 00:00:35,750
+Review the dimensional report. Record the result. Where’s the comparison?
+
+11
+00:00:35,750 --> 00:00:41,406
+UNWRITTEN checks the language of maintenance
+reports against the procedures for each machine.
+
+12
+00:00:41,406 --> 00:00:44,400
+Let’s run it on all forty-eight tickets.
+
+13
+00:00:44,400 --> 00:00:47,391
+Eight potential gaps. Open the first one. On the left,
+
+14
+00:00:47,391 --> 00:00:52,500
+the official procedure. On the right, what people reported doing.
+
+15
+00:00:52,500 --> 00:00:56,139
+Look at step three. Six reports describe the same check.
+
+16
+00:00:56,139 --> 00:01:00,300
+In version three of the procedure, that space is empty.
+
+17
+00:01:00,300 --> 00:01:03,544
+Every observation leads back to the original words,
+
+18
+00:01:03,544 --> 00:01:06,250
+the contributor, and the ticket.
+
+19
+00:01:06,250 --> 00:01:10,332
+Watch the pattern build, incident by incident. Different dates.
+
+20
+00:01:10,332 --> 00:01:17,050
+Different wording. Four contributors describe the same comparison.
+
+21
+00:01:17,050 --> 00:01:20,635
+But what if Kenji left tomorrow, and we lost his records?
+
+22
+00:01:20,635 --> 00:01:25,050
+Exclude him. Four other reports still support the finding.
+
+23
+00:01:25,050 --> 00:01:29,824
+Now challenge the software. Try an unrelated line in a temporary copy.
+
+24
+00:01:29,824 --> 00:01:33,050
+Run the test. The gap stays open.
+
+25
+00:01:33,050 --> 00:01:37,765
+Restore the missing comparison and run it again. Now the wording matches.
+
+26
+00:01:37,765 --> 00:01:42,000
+But look at the five returns after closure. Still five.
+
+27
+00:01:42,000 --> 00:01:45,252
+A better document doesn’t prove the machine is fixed.
+
+28
+00:01:45,252 --> 00:01:47,900
+Those are two different decisions.
+
+29
+00:01:47,900 --> 00:01:52,032
+Here’s a local preview of the actions behind our Rovo agent.
+
+30
+00:01:52,032 --> 00:01:58,800
+We can inspect the evidence it retrieves, trace
+the returns, and request an unsaved draft.
+
+31
+00:01:58,800 --> 00:02:03,405
+A qualified engineer makes the decision. In this sample workspace,
+
+32
+00:02:03,405 --> 00:02:07,600
+we request a review and record what the engineer verified.
+
+33
+00:02:07,600 --> 00:02:09,678
+The proposed note is editable.
+
+34
+00:02:09,678 --> 00:02:15,600
+It asks engineering to evaluate the practice before anyone changes how they work.
+
+35
+00:02:15,600 --> 00:02:19,625
+Approval and publication are separate. We check the version,
+
+36
+00:02:19,625 --> 00:02:24,850
+preserve the original steps, and append the approved note to the sample page.
+
+37
+00:02:24,850 --> 00:02:29,400
+The audit history shows who made each decision, when, and why.
+
+38
+00:02:29,400 --> 00:02:35,220
+The recurring failure gets its own investigation. Preview the timeline, then confirm.
+
+39
+00:02:35,220 --> 00:02:40,650
+The sample task links all six reports without copying private comments.
+
+40
+00:02:40,650 --> 00:02:44,124
+Where else might knowledge disappear? On the robot cell,
+
+41
+00:02:44,124 --> 00:02:50,000
+remove Aiko’s records. The backup ledger now has no identified contributor.
+
+42
+00:02:50,000 --> 00:02:58,800
+UNWRITTEN helps manufacturers preserve the knowledge hidden between
+what their procedures say and what their people actually do.
